@@ -19,11 +19,8 @@
     <% if (post.image && post.image !== 'default.jpg') { %>
       <div>
         <img src="/images/<%= post.image %>" alt="Current image" style="max-width: 200px; margin-bottom: 10px;">
-        <br>
-        <label>
-          <input type="checkbox" name="removeImage" value="true"> Remove current image
-        </label>
       </div>
+
     <% } %>
     <input type="file" id="image" name="image" accept="image/*">
     <small>Select a new image for your blog post (JPG, PNG, or GIF, max 5MB)</small>
