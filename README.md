@@ -27,6 +27,7 @@ FEATURES WE PLANNED TO ACHIEVE WITH THE APP
 7. Most importantly achieve some of the requirements provided
 
 THEME SELECTION
+
 The theme of using most importantly Green and Brown was considered as we were developing something for Malawi Tourism which is involved with nature 
 
 REQUIREMENTS TO RUN THE APP
@@ -35,7 +36,14 @@ REQUIREMENTS TO RUN THE APP
 3. nodemon app.js (optional)
 4. open your browser as directed (http://localhost:3000)
 
-##############################################################################################################################
+Features achieved to develop
+1. The blog allows users to make a new post;
+    the new post allows the user to input a title, share images, and lastly content.
+
+2. The blog also allows the user to update, edit and delete the shared post
+
+3. The blog has a contact form which allows the user to send an email. (however the is being sent to nowhere)
+######################################################################################################################################
 
 
 
