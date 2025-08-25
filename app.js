@@ -47,9 +47,6 @@ app.use(express.static(path.join(__dirname, 'public')));
 app.use(express.urlencoded({ extended: true }));
 app.use(methodOverride('_method'));
 
-/*let posts = [
-  // Your posts array here (unchanged)
-];*/
 
 let posts = [
   {
@@ -238,7 +235,7 @@ app.get('/posts/new', (req, res) => {
   });
 });
 
-// View single post
+/* View single post
 app.get('/posts/:id', (req, res) => {
   const post = posts.find(p => p.id === parseInt(req.params.id));
   if (!post) {
@@ -251,7 +248,7 @@ app.get('/posts/:id', (req, res) => {
     title: `${post.title} - Malawi Tourism Blog`,
     post
   });
-});
+});*/
 
 // Create new post (handle form submission)
 app.post('/posts', upload.single('image'), (req, res) => {
@@ -266,7 +263,7 @@ app.post('/posts', upload.single('image'), (req, res) => {
   // Validation
   if (!title || !content) {
     return res.status(400).render('create', {
-      title: 'Create a new blog post - Malawi Tourism Blog',
+      title: '',
       error: 'Title and content are required',
       post: { title, content }
     });
