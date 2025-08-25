@@ -42,7 +42,7 @@ Features achieved to develop
 2. The blog also allows the user to update, edit and delete the shared post
 
 3. The blog has a contact form which allows the user to send an email. (however the is being sent to nowhere)
-##############################################################################################################################
+######################################################################################################################################
 
 
 
