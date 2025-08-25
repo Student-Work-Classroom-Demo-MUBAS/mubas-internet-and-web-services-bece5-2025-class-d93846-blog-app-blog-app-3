@@ -335,6 +335,7 @@ main {
 
 .form-group input,
 .form-group textarea {
+    text-align: justify;
     width: 100%;
     padding: 14px 12px;
     border: 1px solid #ddd;

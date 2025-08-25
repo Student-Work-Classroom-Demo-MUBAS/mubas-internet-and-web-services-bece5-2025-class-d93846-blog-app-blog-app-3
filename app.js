@@ -62,7 +62,7 @@ let posts = [
       Africa and the ninth largest in the world. The lake is approximately 580 km long and 75 km 
       wide at its widest point, with a total area of about 29,600 km². The lake is famous for 
       being home to more species of fish than any other lake in the world, including at least 700 
-      species of cichlids, with many still waiting to be discovered and described.
+      species of cichlids, with many still waiting to be discovered and described.<br><br>
 
       For the people of Malawi, the lake is a vital resource providing food, water transport, 
       and tourism opportunities. The lake's clear waters and sandy beaches make it a popular 
@@ -87,14 +87,16 @@ let posts = [
       massif was formed about 130 million years ago from a granite upwelling. Over millennia, 
       erosion has sculpted the mountain into its current form with dramatic peaks, deep valleys, 
       and high plateaus. The mountain is known for its unique microclimate, with frequent cloud cover 
-      and higher rainfall than the surrounding areas.Mulanje is ecologically significant as it 
-      hosts numerous endemic species of plants and animals, including the Mulanje cedar 
-      (Widdringtonia whytei), Malawi's national tree. This slow-growing conifer is critically 
-      endangered due to illegal logging and fires. The mountain holds cultural significance for the
+      and higher rainfall than the surrounding areas.<br><br>
+      
+      Mulanje is ecologically significant as it hosts numerous endemic species of plants and animals, 
+      including the Mulanje cedar (Widdringtonia whytei), Malawi's national tree. This slow-growing conifer 
+      is critically endangered due to illegal logging and fires. The mountain holds cultural significance for the
       local people, featuring prominently in local folklore. One legend tells of a powerful spirit,
       Napolo, who resides on the mountain and causes thunderstorms and landslides when displeased.
       Today, Mulanje is a popular destination for hiking and climbing, with several huts maintained
-      by the Malawi Mountain Club providing accommodation for multiday treks. The challenging ascent to Sapitwa Peak offers breathtaking views of the surrounding landscape.</p>
+      by the Malawi Mountain Club providing accommodation for multiday treks. The challenging ascent
+      to Sapitwa Peak offers breathtaking views of the surrounding landscape.
     `,
     createdAt: new Date('2024-07-10')
   },
@@ -110,10 +112,11 @@ let posts = [
       source of several important rivers. The landscape is characterized by rolling grasslands 
       interspersed with patches of forest, dramatic escarpments, and occasional granite outcrops.
       At elevations between 1,800 and 2,500 meters, Nyika has a cool climate unusual for Africa,with
-      temperatures sometimes dropping below freezing in winter. This unique environment supports 
-      flora and fauna not found elsewhere in Malawi, including orchids, proteas, and over 400 species
-      of birds. Large mammals found on the plateau include eland, roan antelope, zebra, leopard, 
-      and elephant. The park is particularly known for its high density of leopards, though these
+      temperatures sometimes dropping below freezing in winter.<br><br>
+      
+      This unique environment supports flora and fauna not found elsewhere in Malawi, including orchids, 
+      proteas, and over 400 species of birds. Large mammals found on the plateau include eland, roan antelope,
+      zebra, leopard, and elephant. The park is particularly known for its high density of leopards, though these
       elusive cats are rarely seen by visitors. The plateau has a rich cultural history, with 
       evidence of human occupation dating back to the Stone Age. During the colonial era, the area
       was set aside as a forest reserve before being declared a national park in 1965.Today, 
@@ -121,7 +124,7 @@ let posts = [
       The park's remote location and unique high-altitude ecosystem offer a wilderness experience 
       unlike any other in Africa.
     `,
-    createdAt: new Date('2023-10-01')
+    createdAt: new Date('2025-Aug-20')
   },
   {
     id: 4,
@@ -137,11 +140,12 @@ let posts = [
       major conservation efforts. In 2015, African Parks assumed management of the reserve and 
       initiated an ambitious program to restore wildlife populations. This included the 
       reintroduction of cheetahs in 2017 and lions in 2018, making Liwonde the only park in Malawi 
-      where visitors can see all of Africa's "Big Five" (except rhino).The Shire River, which 
-      flows along the western boundary of the park, is its lifeblood. Boat safaris along the 
-      river offer excellent opportunities to view wildlife, particularly hippos and crocodiles. 
-      The river is also home to rare and endangered species such as the African skimmer and Nile 
-      monitor lizard. Local communities have lived around the park for generations, and 
+      where visitors can see all of Africa's "Big Five" (except rhino).<br><br>
+      
+      The Shire River, which flows along the western boundary of the park, is its lifeblood. 
+      Boat safaris along the river offer excellent opportunities to view wildlife, particularly hippos 
+      and crocodiles. The river is also home to rare and endangered species such as the African skimmer 
+      and Nile monitor lizard. Local communities have lived around the park for generations, and 
       conservation efforts now include community outreach programs to ensure that local people 
       benefit from tourism and conservation. These initiatives have helped reduce human-wildlife 
       conflict and poaching. Today, visitors to Liwonde can enjoy game drives, boat safaris, and 
@@ -167,7 +171,8 @@ let posts = [
       The plateau is home to various antelope species, monkeys, and over 100 species of birds. 
       The plateau has several streams and rivers that originate from its heights, including the 
       Mulunguzi, Domasi, and Likangala rivers. These water sources feed the surrounding agricultural
-      lands and provide drinking water for the city below.
+      lands and provide drinking water for the city below.<br>
+
       During the colonial era, Zomba was developed as a hill station where British officials 
       could escape the heat of the lowlands. Remnants of this era include the former Governor's 
       residence and various walking trails. The plateau also served as an important site for 
@@ -191,6 +196,7 @@ let posts = [
       Good Hope and friend of David Livingstone, who visited the area in 1859. Livingstone's 
       mission established a base here, making it one of the first places in Malawi visited by 
       Europeans.
+
       The waters around Cape Maclear are home to hundreds of species of colorful cichlid fish, 
       making it a snorkeling and diving paradise. The aquarium-like clarity of the water allows 
       visitors to observe these unique fish in their natural habitat without even getting wet.
@@ -198,6 +204,7 @@ let posts = [
       inhabited by the Chewa people for centuries, and traditional fishing methods are still 
       practiced today. The village offers visitors a glimpse into authentic Malawian life alongside 
       tourist facilities.
+
       earby islands, including Thumbi West Island and Domwe Island, provide excellent opportunities
       for kayaking, hiking, and camping. The area is also known for its spectacular sunsets, which 
       paint the sky and lake in brilliant shades of orange and red. Conservation efforts in the 
