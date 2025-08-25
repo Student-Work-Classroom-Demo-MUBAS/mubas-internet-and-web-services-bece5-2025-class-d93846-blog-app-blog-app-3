@@ -240,7 +240,7 @@ app.get('/about', (req, res) => {
 // Create new post form
 app.get('/posts/new', (req, res) => {
   res.render('create', {
-    title: 'Create New Post - Malawi Tourism Blog',
+    title: '',
     post: {}
   });
 });
