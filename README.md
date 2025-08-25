@@ -27,6 +27,7 @@ FEATURES WE PLANNED TO ACHIEVE WITH THE APP
 7. Most importantly achieve some of the requirements provided
 
 THEME SELECTION
+
 The theme of using most importantly Green and Brown was considered as we were developing something for Malawi Tourism which is involved with nature 
 
 REQUIREMENTS TO RUN THE APP
